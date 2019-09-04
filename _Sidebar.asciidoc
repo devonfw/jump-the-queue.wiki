@@ -8,7 +8,7 @@
 * **devonfw Backend Technologies**
 ** link:devon4j-getting-started-home[devon4j Getting Started]
 *** link:devon4j-overview[devon4j overview]
-*** link:an-devon4j-application[An devon4j application]
+*** link:a-devon4j-application[A devon4j application]
 *** link:build-devon4j-application[Build your own devon4j application]
 *** link:devon4j-components[devon4j application components]
 *** link:devon4j-layers[devon4j layers]
