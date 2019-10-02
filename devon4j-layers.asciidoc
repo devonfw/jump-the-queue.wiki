@@ -465,7 +465,7 @@ The service definition states that we will need to provide a _Search Criteria Tr
 
 If the _Search Criteria_ is empty we will retrieve all the visitors, in other case the result will be filtered.
 
-Call the service POST: `http://localhost:8081/jumpthequeue/services/rest/visitormanagement/v1/visitor/search`
+Call the service *POST*: `http://localhost:8081/jumpthequeue/services/rest/visitormanagement/v1/visitor/search`
 
 in the body we need to define the _SearchCriteria_ object, that will have a pageable defined:
 

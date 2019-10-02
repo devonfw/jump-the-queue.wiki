@@ -506,7 +506,7 @@ For now, we are going to leave the header this way, but in a future, we will sep
 
 As we have already created this component from the section before, let's move on to building the template of the login view.
 
-First, we need to add the Covalent Layout and the card:
+First, we need to add the Covalent Layout and the card to the file _form-login.component.html_ :
 
 [source, html]
 ----
