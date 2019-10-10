@@ -3,7 +3,7 @@ toc::[]
 
 = Testing with devon4j
 
-Testing our applications is one of the most important parts of the development. The _devon4j_ documentation provides a detailed information about the https://github.com/devonfw/devon4j/wiki/guide-testing[testing principles]. In addition to that, in both the DevonfwGuide.pdf (_Write Unit Test Cases_) and in the https://github.com/devonfw/devon/wiki/getting-started-writing-unittest-cases[Devon documentation] you can find information about testing explained, on a more practical way.
+Testing our applications is one of the most important parts of the development. The _devon4j_ documentation provides detailed information about the https://github.com/devonfw/devon4j/wiki/guide-testing[testing principles]. In addition to that, you can also find information about the topic in the link:https://github.com/devonfw/devonfw-guide[devonfw guide].
 
 In this chapter we are going to focus on showing some test examples, and explain briefly how to start testing our _devon4j_ apps.
 
@@ -68,7 +68,7 @@ public class DishmanagementTest extends ComponentTest {
 
 Now that we have briefly overview we are going to add some tests to our _Jump the Queue_ application.
 
-We have a main component for managing _visitors_, so we are going to create a dedicated package for the component within the general testing package. And inside this new package we are going to add a new test class named `VisitormanagementTest.java`
+We have a main component for managing _visitors_, so we are going to create a dedicated package for the component within the `com.devonfw.application.jtqj` package. And inside this new package we are going to add a new test class named `VisitormanagementTest.java`
 
 image::images/devon4j/8.Testing/jumpthequeue_testing_structure.png[width="250", link="images/devon4j/8.Testing/jumpthequeue_testing_structure.png"]
 
@@ -87,6 +87,8 @@ import org.springframework.boot.test.context.SpringBootTest;
 
 import com.devonfw.application.jtqj.SpringBootApp;
 import com.devonfw.application.jtqj.visitormanagement.logic.api.Visitormanagement;
+import com.devonfw.application.jtqj.visitormanagement.logic.api.to.VisitorEto;
+import com.devonfw.application.jtqj.visitormanagement.logic.api.to.VisitorSearchCriteriaTo;
 import com.devonfw.module.test.common.base.ComponentTest;
 
 @SpringBootTest(classes = SpringBootApp.class)
@@ -97,11 +99,16 @@ public class VisitormanagementTest extends ComponentTest{
 }
 ----
 
+[NOTE]
+====
+Please note that the class `VisitormanagementTest` in the code snippet above extends the class `ComponentTest`, so check if this is the case in your code.
+====
+
 Now we can start adding our first test. In link:jump-the-queue-design[Jump the Queue] we have two main functionalities:
 
 - register a visitor returning an _access code_.
 
-- list the current visitors.
+- list the current _visitors_.
 
 Let's add a test to check the first one.
 
@@ -132,7 +139,7 @@ Inside this test we are going to verify the registration process of our app. To 
 
 [NOTE]
 ====
-  In this saveVisitorTest() method that we give as an example, we can see that theres a deleteVisitor at the end, this would be only done if the tests are being use agaisnt the production db. In the case that we got a separate db, the last delete is not needed.
+In this saveVisitorTest() method that we give as an example, we can see that theres a deleteVisitor at the end, this would be only done if the tests are being use agaisnt the production db. In the case that we got a separate db, the last delete is not needed.
 ====
 
 [NOTE]
