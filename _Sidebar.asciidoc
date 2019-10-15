@@ -14,7 +14,7 @@
 . link:devon4j-deployment[devon4j Deployment]
 
 ==== devon4ng (Frontend)
-. link:devon4ng-introduction.asciidoc[devon4ng Introduction]
+. link:devon4ng-introduction[devon4ng Introduction]
 . link:an-devon4ng-application[devon4ng Application]
 . link:angular-components[Angular Components]
 . link:angular-services[Angular Services]
