@@ -52,7 +52,7 @@ C:\...\workspaces\main\jumpthequeue\java>
 
 [NOTE]
 ====
-We are using the `java` https://github.com/devonfw/devon-ide/blob/master/documentation/java.asciidoc[commandlet] of the devon-ide. After the command `create` we are passing the arguments `package`, `groupId` and `version` in this case.
+We are using the `java` https://github.com/devonfw/devon-ide/blob/master/documentation/java.asciidoc[commandlet] of the devon-ide. After the command `create` we are passing the parameters `package`, `groupId` and `version` in this case. These parameters will be stored in the `pom.xml` and help us identify our project. You can learn more about the Maven POM https://maven.apache.org/pom.html#What_is_the_POM[here].
 ====
 
 image::images/devon4j/3.BuildYourOwn/build_successful.png[Build Success, 800]
