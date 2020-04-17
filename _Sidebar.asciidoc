@@ -19,6 +19,7 @@
 . link:devon4ng-components[devon4ng Components]
 . link:devon4ng-services[devon4ng Services]
 . link:build-devon4ng-application[Build a devon4ng Application]
+. link:devon4ng-adding-custom-functionality[devon4ng Custom Functionality]
 . link:devon4ng-deployment[devon4ng Deployment]
 
 ////

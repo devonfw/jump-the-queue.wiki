@@ -54,8 +54,9 @@ IMPORTANT: If you haven't already, please read the devonfw https://github.com/de
 . link:devon4ng-introduction[devon4ng Introduction]
 . link:an-devon4ng-application[devon4ng Application]
 . link:devon4ng-components[devon4ng Components]
-. link:devon4ng-services[Angular Services]
+. link:devon4ng-services[devon4ng Services]
 . link:build-devon4ng-application[Build a devon4ng Application]
+. link:devon4ng-adding-custom-functionality[devon4ng Custom Functionality]
 . link:devon4ng-deployment[Angular Deployment]
 
 ////
